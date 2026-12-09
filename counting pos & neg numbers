@@ -1,0 +1,19 @@
+int a[5], i, pos=0, neg=0;
+    int *p = a;
+
+    printf("Enter 5 elements: ");
+    for(i=0; i<5; i++)
+        scanf("%d", p+i);
+
+    for(i=0; i<5; i++)
+    {
+        if(*(p+i) > 0)
+            pos++;
+        else if(*(p+i) < 0)
+            neg++;
+    }
+
+    printf("Positive = %d\n", pos);
+    printf("Negative = %d", neg);
+
+    return 0;
